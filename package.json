@@ -20,7 +20,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@insforge/sdk": "^1.2.6",
+    "@insforge/sdk": "^1.5.2",
     "better-auth": "^1.1.0",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
